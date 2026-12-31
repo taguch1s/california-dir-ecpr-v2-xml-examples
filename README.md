@@ -107,6 +107,8 @@ The three sheets split a week of payroll into parts that are easy to fill in fro
 2. [`2-weekly-hours.csv`](templates/2-weekly-hours.csv): one row per employee, day and classification.
 3. [`3-weekly-pay.csv`](templates/3-weekly-pay.csv): gross, deductions, net pay and check number.
 
+Prefer Google Sheets? [Make a copy of the combined 3-sheet Google Sheets template](https://docs.google.com/spreadsheets/d/1_Cwp25ADJ1Nz5j8aaogRF9ZcDZoTuvxn6WrSgkrVXIc/copy) (includes a guide tab and the three sheets), then export each sheet as CSV.
+
 DIR's portal doesn't accept these CSV files. It takes manual entry or XML. The sheets are the input format for Local eCPR (below), where you also enter the craft, level, rates and fringe for each classification label, such as `Electrician APP5`. You can also use them as a layout for your own script.
 
 The rows aren't the source of every XML example. Only Demo Alpha appears in both.
@@ -115,7 +117,7 @@ The rows aren't the source of every XML example. Only Demo Alpha appears in both
 
 A real eCPR file holds names, home addresses, SSNs and wages. Don't paste one into an online XML validator, and never commit one to a public repository or attach it to an issue here.
 
-[Local eCPR](https://local-ecpr.pages.dev/?utm_source=github-ecpr), from the maintainer of this repository, has a free offline trial: a single HTML file that you save and open with Wi-Fi off. It checks an existing `.xml` file or your filled-in templates and lists every error and warning. The XML it previews covers only the first employee, with personal details hidden. The full converter is a paid product ($99, one time).
+[Local eCPR](https://local-ecpr.pages.dev/?utm_source=github-ecpr), from the maintainer of this repository, has a free offline trial: a single HTML file that you save and open with Wi-Fi off ([watch the 60-second offline demo on YouTube](https://youtu.be/KFa7Wg8uEYQ)). It checks an existing `.xml` file or your filled-in templates and lists every error and warning. The XML it previews covers only the first employee, with personal details hidden. The full converter is a paid product ($99, one time).
 
 Whichever tool you use, compare the numbers with your payroll before you submit. For files with **fewer than 250 employees**, choose the DIR portal's draft option so you can review the result first. DIR's FAQ says a file with more than 250 employees is submitted instead, even if you choose to review it, so check a large file before you upload it.
 
