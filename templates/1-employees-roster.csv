@@ -1,0 +1,4 @@
+Employee,First name,Middle name,Last name,SSN,ITIN,Street,City,State,ZIP
+Demo Alpha,Demo,,Alpha,000-00-0001,,1 Example Street,Sampletown,CA,90000
+Demo Bravo,Demo,Q,Bravo,000-00-0002,,2 Example Street,Sampletown,CA,90000
+Demo Charlie,Demo,,Charlie,000-00-0003,,3 Example Street,Sampletown,CA,90000

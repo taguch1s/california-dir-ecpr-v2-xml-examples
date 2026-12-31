@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CPR:eCPR xmlns:CPR="https://www.dir.ca.gov/Public-Works/CPR/eCPR-v2.xsd">
+  <CPR:version>2.0</CPR:version>
+  <CPR:contractorInfo>
+    <CPR:contractorName>Example Electric (Demo)</CPR:contractorName>
+    <CPR:contractorPWCR>0000000000</CPR:contractorPWCR>
+  </CPR:contractorInfo>
+  <CPR:projectInfo>
+    <CPR:awardingBody>Demo School District</CPR:awardingBody>
+    <CPR:projectID>000000</CPR:projectID>
+  </CPR:projectInfo>
+  <CPR:payrollInfo>
+    <CPR:statementOfNP>true</CPR:statementOfNP>
+    <CPR:forWeekEnding>2027-01-17</CPR:forWeekEnding>
+  </CPR:payrollInfo>
+</CPR:eCPR>

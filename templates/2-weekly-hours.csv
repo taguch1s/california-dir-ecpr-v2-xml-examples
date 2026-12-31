@@ -1,0 +1,11 @@
+Employee,Work date,Classification,Straight time,Overtime,Double time,Project
+Demo Alpha,01/11/2027,Electrician JW,8.00,,,
+Demo Alpha,01/12/2027,Electrician JW,8.00,,,
+Demo Alpha,01/13/2027,Electrician JW,8.00,2.00,,
+Demo Alpha,01/14/2027,Electrician JW,8.00,,,
+Demo Alpha,01/15/2027,Electrician JW,8.00,,,
+Demo Bravo,01/11/2027,Electrician APP5,8.00,,,
+Demo Bravo,01/12/2027,Electrician APP5,4.00,,,
+Demo Bravo,01/12/2027,Laborer,4.00,,,
+Demo Bravo,01/13/2027,Laborer,8.00,,,
+Demo Charlie,01/14/2027,Laborer,8.00,,,
